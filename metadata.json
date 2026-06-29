@@ -1,0 +1,6 @@
+{
+  "name": "Spanish-Armenian Interactive Reader",
+  "description": "An interactive bilingual language learning app designed to teach Spanish to Armenian speakers through interactive texts, audio pronunciation, flashcards, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
